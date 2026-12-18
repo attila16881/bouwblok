@@ -1,7 +1,7 @@
 {
-  "name": "Tavola",
-  "short_name": "Tavola",
-  "description": "Daily Italian practice for adults, through food, markets, and the trattoria.",
+  "name": "Imparare a Tavola",
+  "short_name": "A Tavola",
+  "description": "Daily Italian practice for adults learning to CEFR A1, through food, markets, and the trattoria.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
